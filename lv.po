@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-01-09 10:42+0100\n"
-"PO-Revision-Date: 2026-11-25 20:55+0000\n"
+"PO-Revision-Date: 2026-12-03 15:04+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/abrt/"
 "libreport/lv/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: ../src/cli/cli.c:66
 msgid ""
@@ -28,10 +28,10 @@ msgid ""
 "   or: & [-vspy] -d PROBLEM_DIR\n"
 "   or: & [-vspy] -x PROBLEM_DIR"
 msgstr ""
-"& [-vsp] -L[PRIEDĒKLIS] [PROBLĒMAS_DIREKTORIJA]\n"
-"   vai: & [-vspy] -e NOTIKUMS PROBLĒMAS_DIREKTORIJA\n"
-"   vai: & [-vspy] -d PROBLĒMAS_DIREKTORIJA\n"
-"   vai: & [-vspy] -x PROBLĒMAS_DIREKTORIJA"
+"& [-vsp] -L[PRIEDĒKLIS] [PROBLĒMAS_MAPE]\n"
+"   vai: & [-vspy] -e NOTIKUMS PROBLĒMAS_MAPE\n"
+"   vai: & [-vspy] -d PROBLĒMAS_MAPE\n"
+"   vai: & [-vspy] -x PROBLĒMAS_MAPE"
 
 #. short_name long_name  value    parameter_name  help
 #: ../src/cli/cli.c:89
@@ -44,7 +44,7 @@ msgstr "Izpildīt tikai šos notikumus"
 
 #: ../src/cli/cli.c:91 ../src/gui-wizard-gtk/main.c:169
 msgid "Remove PROBLEM_DIR after reporting"
-msgstr "Pēc ziņošanas noņemt PROBLĒMAS_DIREKTORIJA"
+msgstr "Pēc ziņošanas noņemt PROBLĒMAS_MAPE"
 
 #: ../src/cli/cli.c:92
 msgid "Expert mode"
@@ -101,7 +101,7 @@ msgstr "# Kodola izmete"
 
 #: ../src/cli/cli-report.c:160
 msgid "# Executable"
-msgstr "# Izpildāmais fails"
+msgstr "# Izpildāmā datne"
 
 #: ../src/cli/cli-report.c:161
 msgid "# Kernel version"
@@ -117,15 +117,15 @@ msgstr "# Avārijas iemesls"
 
 #: ../src/cli/cli-report.c:170
 msgid "# os-release configuration file from root dir"
-msgstr "# os-release konfigurācijas fails no saknes direktorijas"
+msgstr "# os-release konfigurācijas datne no saknes mapes"
 
 #: ../src/cli/cli-report.c:175
 msgid "# Release string of the operating system from root dir"
-msgstr "# Operētājsistēmas laidiena virkne no saknes direktorijas"
+msgstr "# Operētājsistēmas laidiena virkne no saknes mapes"
 
 #: ../src/cli/cli-report.c:183
 msgid "# os-release configuration file"
-msgstr "# os-release konfigurācijas fails"
+msgstr "# os-release konfigurācijas datne"
 
 #: ../src/cli/cli-report.c:188
 msgid "# Release string of the operating system"
@@ -203,12 +203,12 @@ msgstr "Nevar izvilkt pakotni '{0}'"
 #: ../src/client-python/reportclient/debuginfo.py:124
 #, python-brace-format
 msgid "Caching files from {0} made from {1}"
-msgstr "Kešo failus no {0}, kas izveidoti no {1}"
+msgstr "Kešo datnes no {0}, kas izveidotas no {1}"
 
 #: ../src/client-python/reportclient/debuginfo.py:148
 #, python-brace-format
 msgid "Can't extract files from '{0}'. For more information see '{1}'"
-msgstr "Nevar izvilkt failus no '{0}'. Sīkāku informāciju skatiet '{1}'"
+msgstr "Nevar izvilkt datnes no '{0}'. Sīkāku informāciju skatiet '{1}'"
 
 #: ../src/client-python/reportclient/debuginfo.py:163
 #, python-brace-format
@@ -237,7 +237,7 @@ msgstr "Meklē vajadzīgās pakotnes repozitorijos"
 #: ../src/client-python/reportclient/debuginfo.py:347
 #, python-brace-format
 msgid "Can't find packages for {0} debuginfo files"
-msgstr "Nevar atrast pakotnes {0} debuginfo failiem"
+msgstr "Nevar atrast pakotnes {0} debuginfo datnēm"
 
 #: ../src/client-python/reportclient/debuginfo.py:350
 #, python-brace-format
@@ -260,16 +260,16 @@ msgstr "Lietotājs atcēla lejupielādi"
 msgid ""
 "Warning: Not enough free space in tmp dir '{0}' ({1:.2f}Mb left). Continue?"
 msgstr ""
-"Brīdinājums: pagaidu direktorijā '{0}' nepietiek brīvas vietas (atlikuši "
-"{1:.2f} MB). Turpināt?"
+"Brīdinājums: pagaidu mapē '{0}' nepietiek brīvas vietas (atlikuši {1:.2f} MB)"
+". Turpināt?"
 
 #: ../src/client-python/reportclient/debuginfo.py:375
 #, python-brace-format
 msgid ""
 "Warning: Not enough free space in cache dir '{0}' ({1:.2f}Mb left). Continue?"
 msgstr ""
-"Brīdinājums: kešatmiņas direktorijā '{0}' nepietiek brīvas vietas (atlikuši "
-"{1:.2f} MB). Turpināt?"
+"Brīdinājums: kešatmiņas mapē '{0}' nepietiek brīvas vietas (atlikuši {1:.2f} "
+"MB). Turpināt?"
 
 #: ../src/client-python/reportclient/debuginfo.py:398
 #, python-brace-format
@@ -324,7 +324,7 @@ msgstr "Kļūda, inicializējot yum (YumBase.doConfigSetup): '{0!s}'"
 
 #: ../src/client-python/reportclient/yumdebuginfo.py:107
 msgid "Error: can't make cachedir, exiting"
-msgstr "Kļūda: nevar izveidot kešatmiņas direktoriju, beidz darbu"
+msgstr "Kļūda: nevar izveidot kešatmiņas mapi, beidz darbu"
 
 #: ../src/client-python/reportclient/yumdebuginfo.py:116
 msgid "Can't disable repository '{0!s}': {1!s}"
@@ -345,12 +345,12 @@ msgstr "Kļūda, iegūstot metadatus: '{0!s}'"
 
 #: ../src/client-python/reportclient/yumdebuginfo.py:160
 msgid "Error retrieving filelists: '{0!s}'"
-msgstr "Kļūda, iegūstot failu sarakstus: '{0!s}'"
+msgstr "Kļūda, iegūstot datņu sarakstus: '{0!s}'"
 
 #: ../src/client-python/reportclient/yumdebuginfo.py:204
 #, python-brace-format
 msgid "Cannot copy file '{0}': {1}"
-msgstr "Nevar nokopēt failu '{0}': {1}"
+msgstr "Nevar nokopēt datni '{0}': {1}"
 
 #. Follow GTK3's yes-no-buttons order:
 #. * [No] [Yes]
@@ -479,7 +479,7 @@ msgstr "nevar iegūt '%s' noslēpuma vērtību: %s"
 #: ../src/gtk-helpers/problem_details_widget.c:198
 #, c-format
 msgid "$DATA_DIRECTORY/%s (binary file, %s)"
-msgstr "$DATA_DIRECTORY/%s (binārs fails, %s)"
+msgstr "$DATA_DIRECTORY/%s (bināra datne, %s)"
 
 #: ../src/gtk-helpers/problem_details_dialog.c:30
 msgid "Problem details"
@@ -503,10 +503,10 @@ msgid ""
 "\n"
 "GUI tool to analyze and report problem saved in specified PROBLEM_DIR"
 msgstr ""
-"& [-vpdx] [-e NOTIKUMS]... [-g GUI_FAILS] PROBLĒMAS_DIREKTORIJA\n"
+"& [-vpdx] [-e NOTIKUMS]... [-g GUI_DATNE] PROBLĒMAS_MAPE\n"
 "\n"
-"Grafisks rīks norādītajā PROBLĒMAS_DIREKTORIJA saglabātās problēmas analīzei "
-"un ziņošanai par to"
+"Grafisks rīks norādītajā PROBLĒMAS_MAPE saglabātās problēmas analīzei un "
+"ziņošanai par to"
 
 #: ../src/gui-wizard-gtk/wizard.c:340
 #, c-format
@@ -514,12 +514,12 @@ msgid ""
 "Need writable directory, but '%s' is not writable. Move it to '%s' and "
 "operate on the moved data?"
 msgstr ""
-"Vajadzīga rakstāma direktorija, bet '%s' nav rakstāma. Vai pārvietot to uz "
-"'%s' un strādāt ar pārvietotajiem datiem?"
+"Vajadzīga rakstāma mape, bet '%s' nav rakstāma. Vai pārvietot to uz '%s' un "
+"strādāt ar pārvietotajiem datiem?"
 
 #: ../src/gui-wizard-gtk/wizard.c:723
 msgid "View/edit a text file"
-msgstr "Skatīt/rediģēt teksta failu"
+msgstr "Skatīt/rediģēt teksta datni"
 
 #: ../src/gui-wizard-gtk/wizard.c:731
 msgid "_Save"
@@ -553,7 +553,7 @@ msgstr "(noklikšķiniet, lai skatītu/rediģētu)"
 #: ../src/gui-wizard-gtk/wizard.c:1021
 #, c-format
 msgid "(binary file, %llu bytes)"
-msgstr "(binārs fails, baiti: %llu)"
+msgstr "(bināra datne, baiti: %llu)"
 
 #: ../src/gui-wizard-gtk/wizard.c:1121 ../src/report-newt/report-newt.c:332
 msgid "(no description)"
@@ -562,7 +562,7 @@ msgstr "(nav apraksta)"
 #: ../src/gui-wizard-gtk/wizard.c:1129
 #, c-format
 msgid "%llu bytes, %u files"
-msgstr "baiti: %llu, faili: %u"
+msgstr "baiti: %llu, datnes: %u"
 
 #: ../src/gui-wizard-gtk/wizard.c:1381
 msgid "Processing was canceled"
@@ -617,7 +617,7 @@ msgstr "Netika atrasta neviena komanda kodola izmetes apstrādei.\n"
 
 #: ../src/gui-wizard-gtk/wizard.c:1785
 msgid "Processing interrupted: can't continue without writable directory."
-msgstr "Apstrāde pārtraukta: bez rakstāmas direktorijas nevar turpināt."
+msgstr "Apstrāde pārtraukta: bez rakstāmas mapes nevar turpināt."
 
 #: ../src/gui-wizard-gtk/wizard.c:1808
 #, c-format
@@ -649,7 +649,7 @@ msgstr ""
 #: ../src/gui-wizard-gtk/wizard.c:2418
 #, c-format
 msgid "Failed to save file '%s'"
-msgstr "Neizdevās saglabāt failu '%s'"
+msgstr "Neizdevās saglabāt datni '%s'"
 
 #: ../src/gui-wizard-gtk/wizard.c:2619
 #, c-format
@@ -673,11 +673,11 @@ msgstr "_Atvērt"
 #: ../src/gui-wizard-gtk/wizard.c:2888
 #, c-format
 msgid "'%s' is not an ordinary file"
-msgstr "'%s' nav parasts fails"
+msgstr "'%s' nav parasta datne"
 
 #: ../src/gui-wizard-gtk/wizard.c:2901
 msgid "You are trying to copy a file onto itself"
-msgstr "Jūs mēģināt kopēt failu pašu uz sevi"
+msgstr "Jūs mēģināt kopēt datni pašu uz sevi"
 
 #: ../src/gui-wizard-gtk/wizard.c:2907
 #, c-format
@@ -758,7 +758,7 @@ msgstr "_Uz priekšu"
 #. else gtk_widget_hide won't work
 #: ../src/gui-wizard-gtk/wizard.c:3216 ../src/gui-wizard-gtk/wizard.glade.h:9
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: ../src/gui-wizard-gtk/wizard.c:3263
 msgid "Restrict access to the report"
@@ -792,7 +792,7 @@ msgstr ""
 
 #: ../src/gui-wizard-gtk/wizard.glade.h:5
 msgid "file"
-msgstr "fails"
+msgstr "datne"
 
 #: ../src/gui-wizard-gtk/wizard.glade.h:6
 msgid "data"
@@ -860,7 +860,7 @@ msgstr "Izmērs:"
 
 #: ../src/gui-wizard-gtk/wizard.glade.h:18
 msgid "Attach a file"
-msgstr "Pievienot failu"
+msgstr "Pievienot datni"
 
 #: ../src/gui-wizard-gtk/wizard.glade.h:19
 msgid "I reviewed the data and _agree with submitting it"
@@ -909,7 +909,7 @@ msgstr "Detalizēta izvade"
 #: ../src/plugins/reporter-systemd-journal.c:250
 #: ../src/plugins/reporter-upload.c:186 ../src/plugins/reporter-mantisbt.c:283
 msgid "Problem directory"
-msgstr "Problēmas direktorija"
+msgstr "Problēmas mape"
 
 #: ../src/lib/abrt_sock.c:161
 #, c-format
@@ -926,7 +926,7 @@ msgstr "atļauja liegta"
 
 #: ../src/lib/abrt_sock.c:209
 msgid "not a problem directory"
-msgstr "nav problēmas direktorija"
+msgstr "nav problēmas mape"
 
 #: ../src/lib/abrt_sock.c:218
 #, c-format
@@ -957,7 +957,7 @@ msgstr "uid vērtība nav derīga: '%s'"
 #: ../src/lib/create_dump_dir.c:51
 #, c-format
 msgid "'%s' is not correct file name"
-msgstr "'%s' nav pareizs faila nosaukums"
+msgstr "'%s' nav pareizs datnes nosaukums"
 
 #: ../src/lib/create_dump_dir.c:195
 #, c-format
@@ -1050,7 +1050,7 @@ msgstr "Neatbalstīts opcijas tips"
 msgid ""
 "The problem cannot be reported due to an invalid data. '%s' file does not "
 "contain a number."
-msgstr "Par problēmu nevar ziņot nederīgu datu dēļ. Fails '%s' nesatur skaitli."
+msgstr "Par problēmu nevar ziņot nederīgu datu dēļ. Datne '%s' nesatur skaitli."
 
 #: ../src/lib/event_config.c:520
 msgid "Please report this problem to ABRT project developers."
@@ -1430,15 +1430,15 @@ msgid ""
 "\n"
 "Configuration (such as login data) can be supplied via files\n"
 msgstr ""
-"& [-v] --target MĒRĶIS --ticket ID FAILS...\n"
+"& [-v] --target MĒRĶIS --ticket ID DATNE...\n"
 "\n"
-"Augšupielādē FAILUS norādītajā pieteikumā MĒRĶĪ.\n"
+"Augšupielādē DATNES norādītajā pieteikumā MĒRĶĪ.\n"
 "\n"
 "Šis rīks paredzēts, lai atvieglotu pakotnes report lietotāju pāreju\n"
 "uz libreport. Atpazītie MĒRĶI ir 'strata' un 'bugzilla';\n"
 "pirmais augšupielādē uz RHTSupport, otrais — uz Bugzilla.\n"
 "\n"
-"Konfigurāciju (piemēram, pieteikšanās datus) var norādīt failos\n"
+"Konfigurāciju (piemēram, pieteikšanās datus) var norādīt datnēs\n"
 
 #: ../src/plugins/report.c:59
 msgid "'strata' or 'bugzilla'"
@@ -1534,22 +1534,21 @@ msgid ""
 "If not specified, CONFFILE defaults to "
 msgstr ""
 "\n"
-"& [-vbf] [-g GRUPAS_NOSAUKUMS]... [-c KONF_FAILS]... [-F FORMĀTA_FAILS] [-A "
-"FORMĀTA_FAILS2] -d DIREKTORIJA\n"
+"& [-vbf] [-g GRUPAS_NOSAUKUMS]... [-c KONF_DATNE]... [-F FORMĀTA_DATNE] [-A "
+"FORMĀTA_DATNE2] -d MAPE\n"
 "vai:\n"
-"& [-v] [-c KONF_FAILS]... [-d DIREKTORIJA] -t[ID] FAILS...\n"
+"& [-v] [-c KONF_DATNE]... [-d MAPE] -t[ID] DATNE...\n"
 "vai:\n"
-"& [-v] [-c KONF_FAILS]... [-d DIREKTORIJA] -t[ID] -w\n"
+"& [-v] [-c KONF_DATNE]... [-d MAPE] -t[ID] -w\n"
 "vai:\n"
-"& [-v] [-c KONF_FAILS]... -h DUBL_JAUCKODS [-p[PRODUKTS]]\n"
+"& [-v] [-c KONF_DATNE]... -h DUBL_JAUCKODS [-p[PRODUKTS]]\n"
 "\n"
 "Ziņo par problēmu Bugzilla.\n"
 "\n"
-"Rīks nolasa DIREKTORIJU. Tad tas piesakās Bugzilla un mēģina atrast kļūdu\n"
+"Rīks nolasa MAPI. Tad tas piesakās Bugzilla un mēģina atrast kļūdu\n"
 "ar to pašu abrt_hash:HEXSTRING laukā 'Whiteboard'.\n"
 "\n"
-"Ja šāda kļūda netiek atrasta, tiek izveidota jauna kļūda. DIREKTORIJAS "
-"elementi\n"
+"Ja šāda kļūda netiek atrasta, tiek izveidota jauna kļūda. MAPES elementi\n"
 "tiek saglabāti kļūdā kā kļūdas apraksta daļa vai kā pielikumi\n"
 "atkarībā no to tipa un izmēra.\n"
 "\n"
@@ -1560,13 +1559,13 @@ msgstr ""
 "Jaunās vai mainītās kļūdas URL tiek izvadīts uz stdout un ierakstīts\n"
 "elementā 'reported_to'.\n"
 "\n"
-"Opcija -t augšupielādē FAILUS jau izveidotajā kļūdā Bugzilla vietnē.\n"
-"Kļūdas ID tiek iegūts no direktorijas, kas norādīta ar -d DIREKTORIJA.\n"
-"Ja par DIREKTORIJAS problēmas datiem Bugzilla nekad nav ziņots, augšupielāde "
+"Opcija -t augšupielādē DATNES jau izveidotajā kļūdā Bugzilla vietnē.\n"
+"Kļūdas ID tiek iegūts no mapes, kas norādīta ar -d MAPE.\n"
+"Ja par MAPES problēmas datiem Bugzilla nekad nav ziņots, augšupielāde "
 "neizdosies.\n"
 "\n"
-"Opcija -tID augšupielādē FAILUS kļūdā ar norādīto ID Bugzilla vietnē.\n"
-"-d DIREKTORIJA tiek ignorēta.\n"
+"Opcija -tID augšupielādē DATNES kļūdā ar norādīto ID Bugzilla vietnē.\n"
+"-d MAPE tiek ignorēta.\n"
 "\n"
 "Opcija -w pievieno bugzilla lietotāju kļūdas CC sarakstam.\n"
 "\n"
@@ -1574,31 +1573,31 @@ msgstr ""
 "priedēklis TRACKER_NAME. Šī opcija tiek lietota tikai tad, ja jāiesniedz\n"
 "jauna kļūda. Noklusējuma vērtība ir 'ABRT Server'\n"
 "\n"
-"Ja nav norādīts, KONF_FAILS noklusējums ir "
+"Ja nav norādīts, KONF_DATNE noklusējums ir "
 
 #: ../src/plugins/reporter-bugzilla.c:324
 #: ../src/plugins/reporter-rhtsupport.c:549
 #: ../src/plugins/reporter-mantisbt.c:284
 msgid "Configuration file (may be given many times)"
-msgstr "Konfigurācijas fails (var norādīt vairākas reizes)"
+msgstr "Konfigurācijas datne (var norādīt vairākas reizes)"
 
 #: ../src/plugins/reporter-bugzilla.c:325
 #: ../src/plugins/reporter-mantisbt.c:285
 msgid "Formatting file for initial comment"
-msgstr "Formatēšanas fails sākotnējam komentāram"
+msgstr "Formatēšanas datne sākotnējam komentāram"
 
 #: ../src/plugins/reporter-bugzilla.c:326
 #: ../src/plugins/reporter-mantisbt.c:286
 msgid "Formatting file for duplicates"
-msgstr "Formatēšanas fails dublikātiem"
+msgstr "Formatēšanas datne dublikātiem"
 
 #: ../src/plugins/reporter-bugzilla.c:327
 msgid "Attach FILEs [to bug with this ID]"
-msgstr "Pievienot FAILUS [kļūdai ar šo ID]"
+msgstr "Pievienot DATNES [kļūdai ar šo ID]"
 
 #: ../src/plugins/reporter-bugzilla.c:328
 msgid "When creating bug, attach binary files too"
-msgstr "Veidojot kļūdu, pievienot arī binārus failus"
+msgstr "Veidojot kļūdu, pievienot arī bināras datnes"
 
 #: ../src/plugins/reporter-bugzilla.c:329
 #: ../src/plugins/reporter-rhtsupport.c:551
@@ -1810,21 +1809,21 @@ msgid ""
 "Recognized string parameter: SubmitURL.\n"
 "Parameter can be overridden via $KerneloopsReporter_SubmitURL."
 msgstr ""
-"& [-v] [-c KONF_FAILS]... -d DIREKTORIJA\n"
+"& [-v] [-c KONF_DATNE]... -d MAPE\n"
 "\n"
 "Ziņo par kodola oops vietnei kerneloops.org (vai līdzīgai).\n"
 "\n"
-"Faili, kuru nosaukumi ir uzskaitīti $EXCLUDE_FROM_REPORT, netiek iekļauti\n"
+"Datnes, kuru nosaukumi ir uzskaitīti $EXCLUDE_FROM_REPORT, netiek iekļauti\n"
 "tar arhīvā.\n"
 "\n"
-"KONF_FAILS rindām jābūt formātā 'PARAM = VALUE'.\n"
+"KONF_DATNE rindām jābūt formātā 'PARAM = VALUE'.\n"
 "Atpazītais virknes parametrs: SubmitURL.\n"
 "Parametru var aizstāt ar $KerneloopsReporter_SubmitURL."
 
 #: ../src/plugins/reporter-kerneloops.c:174
 #: ../src/plugins/reporter-ureport.c:81
 msgid "Configuration file"
-msgstr "Konfigurācijas fails"
+msgstr "Konfigurācijas datne"
 
 #: ../src/plugins/reporter-mailx.c:83
 #, c-format
@@ -1867,19 +1866,19 @@ msgid ""
 "\n"
 "If not specified, CONFFILE defaults to "
 msgstr ""
-"& [-v] -d DIREKTORIJA [-c KONF_FAILS] [-F FORMĀTA_FAILS]\n"
+"& [-v] -d MAPE [-c KONF_DATNE] [-F FORMĀTA_DATNE]\n"
 "\n"
-"Nosūta problēmas direktorijas DIREKTORIJA saturu pa e-pastu\n"
+"Nosūta problēmas mapes MAPE saturu pa e-pastu\n"
 "\n"
-"Ja nav norādīts, KONF_FAILS noklusējums ir "
+"Ja nav norādīts, KONF_DATNE noklusējums ir "
 
 #: ../src/plugins/reporter-mailx.c:289 ../src/plugins/reporter-upload.c:187
 msgid "Config file"
-msgstr "Konfigurācijas fails"
+msgstr "Konfigurācijas datne"
 
 #: ../src/plugins/reporter-mailx.c:290
 msgid "Formatting file for an email"
-msgstr "Formatēšanas fails e-pastam"
+msgstr "Formatēšanas datne e-pastam"
 
 #: ../src/plugins/reporter-mailx.c:291
 msgid "Notify only (Do not mark the report as sent)"
@@ -1891,21 +1890,21 @@ msgid ""
 "\n"
 "Prints problem information to standard output or FILE"
 msgstr ""
-"& [-v] -d DIREKTORIJA [-o FAILS] [-a yes/no] [-r]\n"
+"& [-v] -d MAPE [-o DATNE] [-a yes/no] [-r]\n"
 "\n"
-"Izvada problēmas informāciju standarta izvadē vai FAILĀ"
+"Izvada problēmas informāciju standarta izvadē vai DATNĒ"
 
 #: ../src/plugins/reporter-print.c:57
 msgid "Output file"
-msgstr "Izvades fails"
+msgstr "Izvades datne"
 
 #: ../src/plugins/reporter-print.c:58
 msgid "Append to, or overwrite FILE"
-msgstr "Pievienot FAILAM vai pārrakstīt to"
+msgstr "Pievienot DATNEI vai pārrakstīt to"
 
 #: ../src/plugins/reporter-print.c:59
 msgid "Create reported_to in DIR"
-msgstr "Izveidot reported_to DIREKTORIJĀ"
+msgstr "Izveidot reported_to MAPĒ"
 
 #: ../src/plugins/reporter-print.c:98
 msgid "Cancelled by user."
@@ -1914,12 +1913,12 @@ msgstr "Lietotājs atcēla."
 #: ../src/plugins/reporter-print.c:108
 #, c-format
 msgid "Can't open '%s' for writing. Please select another file:"
-msgstr "Nevar atvērt '%s' rakstīšanai. Lūdzu, izvēlieties citu failu:"
+msgstr "Nevar atvērt '%s' rakstīšanai. Lūdzu, izvēlieties citu datni:"
 
 #: ../src/plugins/reporter-print.c:153
 #, c-format
 msgid "The report was appended to %s"
-msgstr "Ziņojums tika pievienots failam %s"
+msgstr "Ziņojums tika pievienots datnei %s"
 
 #: ../src/plugins/reporter-print.c:153
 #, c-format
@@ -1967,18 +1966,17 @@ msgid ""
 "If not specified, CONFFILE defaults to "
 msgstr ""
 "\n"
-"& [-v] [-c KONF_FAILS] [-F FORMĀTA_FAILS] -d DIREKTORIJA\n"
+"& [-v] [-c KONF_DATNE] [-F FORMĀTA_DATNE] -d MAPE\n"
 "vai:\n"
-"& [-v] [-c KONF_FAILS] [-d DIREKTORIJA] -t[ID] [-u -C UR_KONF_FAILS] "
-"FAILS...\n"
+"& [-v] [-c KONF_DATNE] [-d MAPE] -t[ID] [-u -C UR_KONF_DATNE] DATNE...\n"
 "\n"
 "Ziņo par problēmu RHTSupport.\n"
 "\n"
-"Ja nav norādīts, KONF_FAILS noklusējums ir "
+"Ja nav norādīts, KONF_DATNE noklusējums ir "
 
 #: ../src/plugins/reporter-rhtsupport.c:550
 msgid "Upload FILEs [to case with this ID]"
-msgstr "Augšupielādēt FAILUS [lietai ar šo ID]"
+msgstr "Augšupielādēt DATNES [lietai ar šo ID]"
 
 #: ../src/plugins/reporter-rhtsupport.c:552
 msgid "Submit uReport before creating a new case"
@@ -1986,11 +1984,11 @@ msgstr "Pirms jaunas lietas izveides iesniegt uReport"
 
 #: ../src/plugins/reporter-rhtsupport.c:553
 msgid "Configuration file for uReport"
-msgstr "uReport konfigurācijas fails"
+msgstr "uReport konfigurācijas datne"
 
 #: ../src/plugins/reporter-rhtsupport.c:554
 msgid "Formatting file for a new case"
-msgstr "Formatēšanas fails jaunai lietai"
+msgstr "Formatēšanas datne jaunai lietai"
 
 #: ../src/plugins/reporter-rhtsupport.c:591
 msgid "Login is not provided by configuration. Please enter your RHTS login:"
@@ -2019,7 +2017,7 @@ msgstr "Sūta ABRT avāriju statistikas datus"
 
 #: ../src/plugins/reporter-rhtsupport.c:741
 msgid "Can't create a temporary directory in "
-msgstr "Nevar izveidot pagaidu direktoriju "
+msgstr "Nevar izveidot pagaidu mapi "
 
 #: ../src/plugins/reporter-rhtsupport.c:766
 msgid ""
@@ -2059,7 +2057,7 @@ msgstr "Saspiež datus"
 
 #: ../src/plugins/reporter-rhtsupport.c:869
 msgid "Can't create temporary file in "
-msgstr "Nevar izveidot pagaidu failu "
+msgstr "Nevar izveidot pagaidu datni "
 
 #. Check for hints and show them if we have something
 #: ../src/plugins/reporter-rhtsupport.c:880
@@ -2115,12 +2113,12 @@ msgid ""
 "into systemd journal as a message. If MESSAGEID is defined, the tool\n"
 "creates a catalog message as well.\n"
 msgstr ""
-"& [-v] [-d DIREKTORIJA] [-m ZIŅOJUMA_ID] [-F FORMĀTA_FAILS] [-p "
+"& [-v] [-d MAPE] [-m ZIŅOJUMA_ID] [-F FORMĀTA_DATNE] [-p "
 "NONE|ESSENTIAL|FULL] [-s SYSLOG_ID]\n"
 "\n"
 "Ziņo problēmas informāciju systemd žurnālā.\n"
 "\n"
-"Rīks nolasa problēmas direktoriju DIREKTORIJA un nosūta tās informāciju\n"
+"Rīks nolasa problēmas mapi MAPE un nosūta tās informāciju\n"
 "systemd žurnālā kā ziņojumu. Ja ir definēts ZIŅOJUMA_ID, rīks\n"
 "izveido arī kataloga ziņojumu.\n"
 
@@ -2130,11 +2128,11 @@ msgstr "Kataloga ziņojuma ID"
 
 #: ../src/plugins/reporter-systemd-journal.c:252
 msgid "Formatting file for catalog message"
-msgstr "Formatēšanas fails kataloga ziņojumam"
+msgstr "Formatēšanas datne kataloga ziņojumam"
 
 #: ../src/plugins/reporter-systemd-journal.c:253
 msgid "Dump problem dir into systemd journal fields"
-msgstr "Izmest problēmas direktoriju systemd žurnāla laukos"
+msgstr "Izmest problēmas mapju systemd žurnāla laukos"
 
 #: ../src/plugins/reporter-systemd-journal.c:254
 msgid "Define SYSLOG_IDENTIFIER systemd journal field"
@@ -2164,10 +2162,9 @@ msgid ""
 "Uploads compressed tarball of problem directory DIR to URL.\n"
 "If URL is not specified, creates tarball in "
 msgstr ""
-"& [-v] -d DIREKTORIJA [-c KONF_FAILS] [-u URL] [-b FAILS] [-r FAILS]\n"
+"& [-v] -d MAPE [-c KONF_DATNE] [-u URL] [-b DATNE] [-r DATNE]\n"
 "\n"
-"Augšupielādē problēmas direktorijas DIREKTORIJA saspiestu tar arhīvu uz "
-"URL.\n"
+"Augšupielādē problēmas mapes MAPE saspiestu tar arhīvu uz URL.\n"
 "Ja URL nav norādīts, izveido tar arhīvu "
 
 #: ../src/plugins/reporter-upload.c:188
@@ -2176,11 +2173,11 @@ msgstr "Bāzes URL, uz kuru augšupielādēt"
 
 #: ../src/plugins/reporter-upload.c:189
 msgid "SSH public key file"
-msgstr "SSH publiskās atslēgas fails"
+msgstr "SSH publiskās atslēgas datne"
 
 #: ../src/plugins/reporter-upload.c:190
 msgid "SSH private key file"
-msgstr "SSH privātās atslēgas fails"
+msgstr "SSH privātās atslēgas datne"
 
 #: ../src/plugins/reporter-upload.c:219
 msgid ""
@@ -2247,22 +2244,20 @@ msgid ""
 "If not specified, CONFFILE defaults to "
 msgstr ""
 "\n"
-"& [-vf] [-c KONF_FAILS]... [-F FORMĀTA_FAILS] [-A FORMĀTA_FAILS2] -d "
-"DIREKTORIJA\n"
+"& [-vf] [-c KONF_DATNE]... [-F FORMĀTA_DATNE] [-A FORMĀTA_DATNE2] -d MAPE\n"
 "vai:\n"
-"& [-v] [-c KONF_FAILS]... [-d DIREKTORIJA] -t[ID] FAILS...\n"
+"& [-v] [-c KONF_DATNE]... [-d MAPE] -t[ID] DATNE...\n"
 "vai:\n"
-"& [-v] [-c KONF_FAILS]... [-d DIREKTORIJA] -t[ID] -w\n"
+"& [-v] [-c KONF_DATNE]... [-d MAPE] -t[ID] -w\n"
 "vai:\n"
-"& [-v] [-c KONF_FAILS]... -h DUBL_JAUCKODS\n"
+"& [-v] [-c KONF_DATNE]... -h DUBL_JAUCKODS\n"
 "\n"
 "Ziņo par problēmu MantisBT.\n"
 "\n"
-"Rīks nolasa DIREKTORIJU. Tad tas mēģina atrast problēmas pieteikumu\n"
+"Rīks nolasa MAPI. Tad tas mēģina atrast problēmas pieteikumu\n"
 "ar to pašu abrt_hash pielāgotajā laukā 'abrt_hash'.\n"
 "\n"
-"Ja šāds pieteikums netiek atrasts, tiek izveidots jauns. DIREKTORIJAS "
-"elementi\n"
+"Ja šāds pieteikums netiek atrasts, tiek izveidots jauns. MAPES elementi\n"
 "tiek saglabāti pieteikumā kā apraksta daļa vai kā pielikumi\n"
 "atkarībā no to tipa un izmēra.\n"
 "\n"
@@ -2274,28 +2269,28 @@ msgstr ""
 "Jaunā vai mainītā pieteikuma URL tiek izvadīts uz stdout un ierakstīts\n"
 "elementā 'reported_to'.\n"
 "\n"
-"Opcija -t augšupielādē FAILUS jau izveidotajā pieteikumā MantisBT vietnē.\n"
-"Pieteikuma ID tiek iegūts no direktorijas, kas norādīta ar -d DIREKTORIJA.\n"
-"Ja par DIREKTORIJAS problēmas datiem MantisBT nekad nav ziņots, augšupielāde "
+"Opcija -t augšupielādē DATNES jau izveidotajā pieteikumā MantisBT vietnē.\n"
+"Pieteikuma ID tiek iegūts no mapes, kas norādīta ar -d MAPE.\n"
+"Ja par MAPES problēmas datiem MantisBT nekad nav ziņots, augšupielāde "
 "neizdosies.\n"
 "\n"
-"Opcija -tID augšupielādē FAILUS pieteikumā ar norādīto ID MantisBT vietnē.\n"
-"-d DIREKTORIJA tiek ignorēta.\n"
+"Opcija -tID augšupielādē DATNES pieteikumā ar norādīto ID MantisBT vietnē.\n"
+"-d MAPE tiek ignorēta.\n"
 "\n"
 "Opcija -r iestata lauku URL uz pēdējo URL no elementa reporter_to, kam ir\n"
 "priedēklis TRACKER_NAME. Šī opcija tiek lietota tikai tad, ja jāiesniedz\n"
 "jauns pieteikums. Noklusējuma vērtība ir 'ABRT Server'\n"
 "\n"
-"Ja nav norādīts, KONF_FAILS noklusējums ir "
+"Ja nav norādīts, KONF_DATNE noklusējums ir "
 
 #: ../src/plugins/reporter-mantisbt.c:287
 msgid "Attach FILEs [to issue with this ID]"
-msgstr "Pievienot FAILUS [pieteikumam ar šo ID]"
+msgstr "Pievienot DATNES [pieteikumam ar šo ID]"
 
 #: ../src/plugins/reporter-mantisbt.c:326
 #, c-format
 msgid "Can't open problem dir '%s'."
-msgstr "Nevar atvērt problēmas direktoriju '%s'."
+msgstr "Nevar atvērt problēmas mapi '%s'."
 
 #: ../src/plugins/reporter-mantisbt.c:348
 msgid "Looking for similar problems in MantisBT"
@@ -2329,7 +2324,7 @@ msgstr "Izmanto MantisBT ID '%s'"
 #: ../src/plugins/reporter-mantisbt.c:402
 #, c-format
 msgid "Attaching file '%s' to issue %s"
-msgstr "Pievieno failu '%s' pieteikumam %s"
+msgstr "Pievieno datni '%s' pieteikumam %s"
 
 #: ../src/plugins/reporter-mantisbt.c:432
 #, c-format
@@ -2348,7 +2343,7 @@ msgstr "Izveido jaunu pieteikumu"
 #: ../src/plugins/reporter-mantisbt.c:550
 #, c-format
 msgid "Invalid format file: %s"
-msgstr "Nederīgs formāta fails: %s"
+msgstr "Nederīga formāta datne: %s"
 
 #: ../src/plugins/reporter-mantisbt.c:554
 msgid "Failed to format problem data"
@@ -2366,7 +2361,7 @@ msgstr "Pievieno pieteikumam %i pielikumus"
 #: ../src/plugins/reporter-mantisbt.c:648
 #, c-format
 msgid "Invalid duplicate format file: '%s"
-msgstr "Nederīgs dublikātu formāta fails: '%s"
+msgstr "Nederīga dublikātu formāta datne: '%s"
 
 #: ../src/plugins/reporter-mantisbt.c:652
 msgid "Failed to format duplicate comment from problem data"
@@ -2478,15 +2473,15 @@ msgstr "Žurnalētājs"
 
 #: ../src/plugins/report_Logger.xml.in.h:2
 msgid "Save as text file"
-msgstr "Saglabāt kā teksta failu"
+msgstr "Saglabāt kā teksta datni"
 
 #: ../src/plugins/report_Logger.xml.in.h:3
 msgid "Log File"
-msgstr "Žurnāla fails"
+msgstr "Žurnāla datne"
 
 #: ../src/plugins/report_Logger.xml.in.h:4
 msgid "Name of the logfile"
-msgstr "Žurnāla faila nosaukums"
+msgstr "Žurnāla datnes nosaukums"
 
 #: ../src/plugins/report_Logger.xml.in.h:5
 msgid "Append"
@@ -2534,7 +2529,7 @@ msgstr "Sūtīt binārus datus"
 
 #: ../src/plugins/report_Mailx.xml.in.h:10
 msgid "Send binary files like coredump"
-msgstr "Sūtīt binārus failus, piemēram, kodola izmeti"
+msgstr "Sūtīt bināras datnes, piemēram, kodola izmeti"
 
 #: ../src/plugins/report_RHTSupport.xml.in.h:1
 #: ../src/plugins/report_RHTSupport_AddData.xml.in.h:1
@@ -2587,7 +2582,7 @@ msgstr "Ziņojumu augšupielādētājs"
 
 #: ../src/plugins/report_Uploader.xml.in.h:2
 msgid "Upload as tar.gz file (via FTP/SCP/...)"
-msgstr "Augšupielādēt kā tar.gz failu (caur FTP/SCP/...)"
+msgstr "Augšupielādēt kā tar.gz datni (caur FTP/SCP/...)"
 
 #: ../src/plugins/report_Uploader.xml.in.h:3
 msgid "URL"
@@ -2606,9 +2601,9 @@ msgid ""
 "Examples:&#xA;ftp://[user[:pass]@]host/dir/[file.tar.gz]&#xA;scp://[user[:"
 "pass]@]host/dir/[file.tar.gz]&#xA;file:///dir/[file.tar.gz]"
 msgstr ""
-"Piemēri:&#xA;ftp://[lietotājs[:parole]@]resursdators/direktorija/"
-"[fails.tar.gz]&#xA;scp://[lietotājs[:parole]@]resursdators/direktorija/"
-"[fails.tar.gz]&#xA;file:///direktorija/[fails.tar.gz]"
+"Piemēri:&#xA;ftp://[lietotājs[:parole]@]resursdators/mape/"
+"[datne.tar.gz]&#xA;scp://[lietotājs[:parole]@]resursdators/mape/"
+"[datne.tar.gz]&#xA;file:///mape/[datne.tar.gz]"
 
 #: ../src/plugins/report_Uploader.xml.in.h:7
 msgid "Use this field if you do not want to have user name in URL"
@@ -2628,19 +2623,19 @@ msgstr "Iestata FTP izmantojamo starpniekserveri"
 
 #: ../src/plugins/report_Uploader.xml.in.h:16
 msgid "SSH Public key file"
-msgstr "SSH publiskās atslēgas fails"
+msgstr "SSH publiskās atslēgas datne"
 
 #: ../src/plugins/report_Uploader.xml.in.h:17
 msgid "Use this field to specify SSH public keyfile"
-msgstr "Izmantojiet šo lauku, lai norādītu SSH publiskās atslēgas failu"
+msgstr "Izmantojiet šo lauku, lai norādītu SSH publiskās atslēgas datni"
 
 #: ../src/plugins/report_Uploader.xml.in.h:18
 msgid "SSH Private key file"
-msgstr "SSH privātās atslēgas fails"
+msgstr "SSH privātās atslēgas datne"
 
 #: ../src/plugins/report_Uploader.xml.in.h:19
 msgid "Use this field to specify SSH private keyfile"
-msgstr "Izmantojiet šo lauku, lai norādītu SSH privātās atslēgas failu"
+msgstr "Izmantojiet šo lauku, lai norādītu SSH privātās atslēgas datni"
 
 #: ../src/plugins/report_uReport.xml.in.h:1
 msgid "uReport"
@@ -2673,7 +2668,7 @@ msgstr "Ziņot par problēmām ārpus pakotnēm"
 
 #: ../src/plugins/report_uReport.xml.in.h:8
 msgid "Report problems coming from unpackaged executables."
-msgstr "Ziņot par problēmām, ko izraisa izpildāmie faili, kas nav no pakotnēm."
+msgstr "Ziņot par problēmām, ko izraisa izpildāmās datnes, kas nav no pakotnēm."
 
 #: ../src/plugins/report_uReport.xml.in.h:9
 msgid "Contact email address"
@@ -2850,7 +2845,7 @@ msgstr "MantisBT pieprasījuma kļūda vietnē '%s'"
 #: ../src/plugins/mantisbt.c:743
 #, c-format
 msgid "Failed to attach file: '%s'"
-msgstr "Neizdevās pievienot failu: '%s'"
+msgstr "Neizdevās pievienot datni: '%s'"
 
 #: ../src/plugins/mantisbt.c:762
 #, c-format
@@ -2947,7 +2942,7 @@ msgstr "Izmantot HTTP autentifikāciju"
 
 #: ../src/plugins/reporter-ureport.c:80
 msgid "Additional files included in 'auth' key"
-msgstr "Papildu faili, kas iekļauti atslēgā 'auth'"
+msgstr "Papildu datnes, kas iekļautas atslēgā 'auth'"
 
 #: ../src/plugins/reporter-ureport.c:83
 msgid "bthash of uReport to attach (conflicts with -A)"
@@ -2966,7 +2961,7 @@ msgid ""
 "contact e-mail address from environment or configuration file (requires -a|-"
 "A, conflicts with -e)"
 msgstr ""
-"kontaktpersonas e-pasta adrese no vides vai konfigurācijas faila "
+"kontaktpersonas e-pasta adrese no vides vai konfigurācijas datnes "
 "(nepieciešams -a|-A, konfliktē ar -e)"
 
 #: ../src/plugins/reporter-ureport.c:91
@@ -3027,14 +3022,13 @@ msgid ""
 "\n"
 "Reads the default configuration from "
 msgstr ""
-"& [-v] [-c FAILS] [-u URL] [-k] [-t AVOTS] [-h AKREDITĀCIJAS_DATI]\n"
-"  [-A -a bthash -B -b kļūdas-id -E -e e-pasts -O -o komentārs] [-d "
-"DIREKTORIJA]\n"
+"& [-v] [-c DATNE] [-u URL] [-k] [-t AVOTS] [-h AKREDITĀCIJAS_DATI]\n"
+"  [-A -a bthash -B -b kļūdas-id -E -e e-pasts -O -o komentārs] [-d MAPE]\n"
 "  [-A -a bthash -T ATTACHMENT_TYPE -r REPORT_RESULT_TYPE -L RESULT_FIELD] [-"
-"d DIREKTORIJA]\n"
-"  [-A -a bthash -T ATTACHMENT_TYPE -l DATI] [-d DIREKTORIJA]\n"
-"& [-v] [-c FAILS] [-u URL] [-k] [-t AVOTS] [-h AKREDITĀCIJAS_DATI] [-i "
-"AUTH_ITEMS] [-d DIREKTORIJA]\n"
+"d MAPE]\n"
+"  [-A -a bthash -T ATTACHMENT_TYPE -l DATI] [-d MAPE]\n"
+"& [-v] [-c DATNE] [-u URL] [-k] [-t AVOTS] [-h AKREDITĀCIJAS_DATI] [-i "
+"AUTH_ITEMS] [-d MAPE]\n"
 "\n"
 "Augšupielādēt mikroziņojumu vai pievienot pielikumu mikroziņojumam\n"
 "\n"
@@ -3060,11 +3054,11 @@ msgstr "No Bugzilla URL '%s' nevar parsēt kļūdas ID"
 
 #: ../src/plugins/reporter-ureport.c:230
 msgid "Cannot attach comment from 'comment' file"
-msgstr "Nevar pievienot komentāru no faila 'comment'"
+msgstr "Nevar pievienot komentāru no datnes 'comment'"
 
 #: ../src/plugins/reporter-ureport.c:232
 msgid "'comment' file is empty"
-msgstr "Fails 'comment' ir tukšs"
+msgstr "Datne 'comment' ir tukša"
 
 #: ../src/plugins/reporter-ureport.c:243
 #, c-format
@@ -3133,13 +3127,13 @@ msgid ""
 "\n"
 "newt tool to report problem saved in specified DIR"
 msgstr ""
-"& [-d] DIREKTORIJA\n"
+"& [-d] MAPE\n"
 "\n"
-"newt rīks ziņošanai par problēmu, kas saglabāta norādītajā DIREKTORIJĀ"
+"newt rīks ziņošanai par problēmu, kas saglabāta norādītajā MAPĒ"
 
 #: ../src/report-newt/report-newt.c:396
 msgid "Remove DIR after reporting"
-msgstr "Pēc ziņošanas noņemt DIREKTORIJU"
+msgstr "Pēc ziņošanas noņemt MAPI"
 
 #: ../src/workflows/workflow_AnacondaFedora.xml.in.h:1
 msgid "Report a bug to Fedora maintainers"
@@ -3257,7 +3251,7 @@ msgstr "Apstrādāt JavaScript izņēmumu, izmantojot Fedora infrastruktūru"
 #: ../src/workflows/workflow_LoggerCCpp.xml.in.h:1
 #: ../src/workflows/workflow_Logger.xml.in.h:1
 msgid "Export the problem data information to a text file"
-msgstr "Eksportēt problēmas datu informāciju teksta failā"
+msgstr "Eksportēt problēmas datu informāciju teksta datnē"
 
 #: ../src/workflows/workflow_LoggerCCpp.xml.in.h:2
 #: ../src/workflows/workflow_Logger.xml.in.h:2
@@ -3265,7 +3259,7 @@ msgid ""
 "Analyze the problem locally and export the problem data information to a "
 "text file"
 msgstr ""
-"Analizēt problēmu lokāli un eksportēt problēmas datu informāciju teksta failā"
+"Analizēt problēmu lokāli un eksportēt problēmas datu informāciju teksta datnē"
 
 #: ../src/workflows/workflow_MailxCCpp.xml.in.h:1
 #: ../src/workflows/workflow_Mailx.xml.in.h:1
